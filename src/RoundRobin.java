@@ -40,16 +40,6 @@ public class RoundRobin {
         this.demotedProcesses = new ArrayList<>();
     }
 
-    /**
-     * Adds every process that has arrived by currentTime to Tier 1.
-     *
-     * ACS should call this before selecting the next process. Processes are
-     * inserted in ascending arrival-time order. If arrival times are equal,
-     * their original order in allProcesses is preserved.
-     * Already-admitted and already-completed processes are not added again.
-     *
-     * @return the number of newly admitted processes.
-     */
     public int addArrivedProcesses(List<Process> allProcesses, int currentTime) {
         Objects.requireNonNull(allProcesses, "Process list cannot be null.");
 
